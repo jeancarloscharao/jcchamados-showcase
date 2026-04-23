@@ -2,6 +2,8 @@
 
 O **JC Chamados** é uma plataforma completa de gestão de chamados (tickets), desenvolvida para organizar solicitações internas, aprovações, execução e acompanhamento com controle de SLA e auditoria.
 
+[![🎥 Assista à demonstração](https://img.youtube.com/vi/aN0EaSuRPVI/maxresdefault.jpg)](https://www.youtube.com/watch?v=aN0EaSuRPVI)
+
 A solução atende cenários corporativos onde é necessário rastrear demandas, controlar fluxos e garantir qualidade no atendimento.
 
 ---
